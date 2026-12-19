@@ -1,0 +1,13 @@
+### macOS ###
+.DS_Store
+
+### Python ###
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+
+### Generated ###
+*.db
